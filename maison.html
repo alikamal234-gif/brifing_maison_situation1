@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700;900&family=Noto+Sans:wght@400;500;700;900&display=swap">
+
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    body{
+        font-family: "Work Sans", sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .main_contenet{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        width: 100vw;
+    }
+    .head_page{
+        display: flex;
+        justify-content: space-between;
+        height: 60px;
+        border-bottom: 1px solid black;
+        background-color: #f1f2f4;
+        align-items: center;
+        padding: 12px 40px;
+        font-weight: 14px;
+        width: 100%;
+
+    }
+    .head_page nav{
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+    .head_page ul{
+        display: flex;
+        gap: 20px;
+        list-style: none;
+        align-items: center;
+    }
+    a{
+        text-decoration: none;
+    }
+    .button--por--view{
+        background-color: #b2c5e5;
+        padding: 16px 20px;
+        color: #121416;
+        border-radius: 12px;
+        font-weight: 700;
+        font-size: 14px;
+    }
+    .logo--name{
+        display: flex;
+        gap: 10px;
+    }
+    .main_contenet{
+        width: 90%;
+        
+    }
+    .box_main{
+        min-height: 480px;
+        color: #FFFFFF;
+        padding: 40px;
+        line-height: 37px;
+        background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAYKFRxdYXCyZt_R25M0l0iIeR5scEOFHZlpc8u9OgTxrFXOc3-Pao9oAmpyvRDmWm12RBnkIPmO5cO2VwlIcoxfm77ZkIxQqOTxF66kOCh4g8oq1D4Vp26xNa0Xqliv8jsOsfBUCDtH8doz2Rq-AUG4kMMh88mxlR9E6xCavVU3rcf0jU5VF3YYVThsHTLtcuLwnZXh4_QIeX-9hPy6lTJTcz0xLX3-WITTdYMESn1XfVbay2yEy4r1p-CP_5UdkMlG2cjR57_ueY);
+        display: flex;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        justify-content: center;
+        align-items: center;
+        margin-top: 20px;
+        border-radius: 10px;
+    }
+    .contnt--text{
+        text-align: center;
+    }
+    .box_about{
+        width: 100%;
+        padding: 40px 0;
+
+    }
+    
+    .box_services{
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        min-height: 480px;
+    }
+    .box--serv{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+    .image{
+        width: 300px;
+        height: 50%;
+        border-radius: 12px;
+    }
+    footer{
+        width: 100%;
+        background-color: #FFFFFF;
+        color: #6a7281;
+        list-style: none;
+        height: 100px;
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    footer a{
+        font-weight: 16px;
+        
+    }
+    footer p {
+        text-align: center;
+
+    }
+    .information--final{
+        display: flex;
+        justify-content: space-around;
+        width: 100%;
+    }
+    .title{
+        margin: 20px 0;
+    }
+    p{
+        font-family: "Noto Sans", sans-serif;
+    }
+</style>
+<body>
+    <header class="head_page">
+        <div class="logo--name">
+            <img src="logo.png" alt="">
+            <h3>My Web Portfolio</h3>
+    </div>
+        
+        <nav>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Services</a></li>
+                <li><a href="">Contact</a></li>
+                <li class="button--por--view"><a href="">View Portfolio</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="main_contenet">
+        <section class="box_main">
+            <div class="contnt--text">
+                <h1>Welcome to My Web Portfolio</h1>
+            <p>i'm a passionate web devloper specializing in HTML and CSS . Explore my projects below to see my skills in action.</p>
+            <button class="button--por--view" type="submit">View Portfolio</button>
+            </div>
+            
+        </section>
+
+        <section class="box_about">
+            <h3 class="title">About Me</h3>
+            <p>sI am a dedicated web developer with a strong foundation in HTML and CSS. My goal is to create visually appealing and user-friendly websites that meet the needs of my clients. I am constantly learning and improving my skills to stay up-to-date with the latest web development trends.</p>
+
+        </section>
+
+        <section class="box_services">
+            <h3 class="title">Services</h3>
+            <div class="box--web-design box--serv">
+                <div class="content--writing">
+                    <h4>Web Design</h4>
+                    <p>Creating visually appealing and responsive website designs tailored to your brand.</p>
+                </div>
+                <img src="img1.png" class="image"  alt="">
+            </div>
+            <div class="box--fron--dev box--serv">
+                <div class="content--writing">
+                    <h4>Front-end developement</h4>
+                    <p>Implementing designs using HTML, CSS, and JavaScript to create interactive and dynamic websites.</p>
+                </div>
+                <img src="img2.png" class="image" alt="">
+            </div>
+            <div class="box--website--maint box--serv">
+                <div class="content--writing">
+                    <h4>Website Maintenance</h4>
+                    <p>Providing ongoing support and updates to ensure your website remains functional and secure.</p>
+                </div>
+                <img src="img3.png" class="image" alt="">
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="information--final">
+            <li><a href="">Home</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Service</a></li>
+            <li><a href="">Contact</a></li>
+        </div>
+        <div class="years">
+            <p>2025 My Web Portfolio. All right reserved</p>
+        </div>
+    </footer>
+</body>
+</html>
